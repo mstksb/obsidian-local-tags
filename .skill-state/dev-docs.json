@@ -1,0 +1,40 @@
+{
+  "README.md": {
+    "skill-name": "dev-docs",
+    "skill-ver": "0.2.0",
+    "target": "README.md",
+    "model-name": "gpt-6.1-sol",
+    "reasoning-effort": "xhigh",
+    "summary": "タグ概要の同一行定義・表示・完全タグ名とファイル範囲・曖昧構造、パネル常設操作説明、公開検証観点を反映。部分更新で既存形式を維持",
+    "guide": "unknown",
+    "template-guide-version": "unknown"
+  },
+  "CHANGELOG.md": {
+    "skill-name": "dev-docs",
+    "skill-ver": "0.2.0",
+    "target": "CHANGELOG.md",
+    "model-name": "gpt-6.1-sol",
+    "reasoning-effort": "xhigh",
+    "summary": "0.5.0公開準備の計画・状態と版情報を更新し、公開資料の既存形式を確認"
+  },
+  "docs/usage.md": {
+    "skill-name": "dev-docs",
+    "skill-ver": "0.2.0",
+    "target": "docs/usage.md",
+    "model-name": "gpt-6.1-sol",
+    "reasoning-effort": "xhigh",
+    "summary": "タグ概要の同一行定義・表示・完全タグ名とファイル範囲・曖昧構造、パネル常設操作説明、公開検証観点を反映。部分更新で既存形式を維持",
+    "guide": "unknown",
+    "template-guide-version": "unknown"
+  },
+  "docs/development.md": {
+    "skill-name": "dev-docs",
+    "skill-ver": "0.2.0",
+    "target": "docs/development.md",
+    "model-name": "gpt-6.1-sol",
+    "reasoning-effort": "xhigh",
+    "summary": "タグ概要の同一行定義・表示・完全タグ名とファイル範囲・曖昧構造、パネル常設操作説明、公開検証観点を反映。部分更新で既存形式を維持",
+    "guide": "unknown",
+    "template-guide-version": "unknown"
+  }
+}
