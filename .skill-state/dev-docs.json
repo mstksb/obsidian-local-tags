@@ -36,5 +36,113 @@
     "summary": "タグ概要の同一行定義・表示・完全タグ名とファイル範囲・曖昧構造、パネル常設操作説明、公開検証観点を反映。部分更新で既存形式を維持",
     "guide": "unknown",
     "template-guide-version": "unknown"
+  },
+  "README.ja.md": {
+    "skill-name": "dev-docs",
+    "skill-ver": "0.2.0",
+    "target": "README.ja.md",
+    "applied-at": "2026-11-11T19:17:52+09:00",
+    "model-name": "gpt-6.1-sol",
+    "reasoning-effort": "xhigh",
+    "result": "changed"
+  },
+  "docs/usage.ja.md": {
+    "skill-name": "dev-docs",
+    "skill-ver": "0.2.0",
+    "target": "docs/usage.ja.md",
+    "applied-at": "2026-11-11T19:17:52+09:00",
+    "model-name": "gpt-6.1-sol",
+    "reasoning-effort": "xhigh",
+    "result": "changed"
+  },
+  "README.zh-CN.md": {
+    "skill-name": "dev-docs",
+    "skill-ver": "0.2.0",
+    "target": "README.zh-CN.md",
+    "applied-at": "2026-11-11T19:17:52+09:00",
+    "model-name": "gpt-6.1-sol",
+    "reasoning-effort": "xhigh",
+    "result": "changed"
+  },
+  "docs/usage.zh-CN.md": {
+    "skill-name": "dev-docs",
+    "skill-ver": "0.2.0",
+    "target": "docs/usage.zh-CN.md",
+    "applied-at": "2026-11-11T19:17:52+09:00",
+    "model-name": "gpt-6.1-sol",
+    "reasoning-effort": "xhigh",
+    "result": "changed"
+  },
+  "README.zh-TW.md": {
+    "skill-name": "dev-docs",
+    "skill-ver": "0.2.0",
+    "target": "README.zh-TW.md",
+    "applied-at": "2026-11-11T19:17:52+09:00",
+    "model-name": "gpt-6.1-sol",
+    "reasoning-effort": "xhigh",
+    "result": "changed"
+  },
+  "docs/usage.zh-TW.md": {
+    "skill-name": "dev-docs",
+    "skill-ver": "0.2.0",
+    "target": "docs/usage.zh-TW.md",
+    "applied-at": "2026-11-11T19:17:52+09:00",
+    "model-name": "gpt-6.1-sol",
+    "reasoning-effort": "xhigh",
+    "result": "changed"
+  },
+  "README.es.md": {
+    "skill-name": "dev-docs",
+    "skill-ver": "0.2.0",
+    "target": "README.es.md",
+    "applied-at": "2026-11-11T19:17:52+09:00",
+    "model-name": "gpt-6.1-sol",
+    "reasoning-effort": "xhigh",
+    "result": "changed"
+  },
+  "docs/usage.es.md": {
+    "skill-name": "dev-docs",
+    "skill-ver": "0.2.0",
+    "target": "docs/usage.es.md",
+    "applied-at": "2026-11-11T19:17:52+09:00",
+    "model-name": "gpt-6.1-sol",
+    "reasoning-effort": "xhigh",
+    "result": "changed"
+  },
+  "README.pt-BR.md": {
+    "skill-name": "dev-docs",
+    "skill-ver": "0.2.0",
+    "target": "README.pt-BR.md",
+    "applied-at": "2026-11-11T19:17:52+09:00",
+    "model-name": "gpt-6.1-sol",
+    "reasoning-effort": "xhigh",
+    "result": "changed"
+  },
+  "docs/usage.pt-BR.md": {
+    "skill-name": "dev-docs",
+    "skill-ver": "0.2.0",
+    "target": "docs/usage.pt-BR.md",
+    "applied-at": "2026-11-11T19:17:52+09:00",
+    "model-name": "gpt-6.1-sol",
+    "reasoning-effort": "xhigh",
+    "result": "changed"
+  },
+  "README.de.md": {
+    "skill-name": "dev-docs",
+    "skill-ver": "0.2.0",
+    "target": "README.de.md",
+    "applied-at": "2026-11-11T19:17:52+09:00",
+    "model-name": "gpt-6.1-sol",
+    "reasoning-effort": "xhigh",
+    "result": "changed"
+  },
+  "docs/usage.de.md": {
+    "skill-name": "dev-docs",
+    "skill-ver": "0.2.0",
+    "target": "docs/usage.de.md",
+    "applied-at": "2026-11-11T19:17:52+09:00",
+    "model-name": "gpt-6.1-sol",
+    "reasoning-effort": "xhigh",
+    "result": "changed"
   }
 }
