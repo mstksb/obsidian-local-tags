@@ -28,6 +28,8 @@ Use individual commands when investigating a specific change:
 
 Tests focus on documented behavior, input/output boundaries, editing state, and DOM results. These checks run without launching Obsidian. Their success does not establish that actual application input, focus, or theme appearance has been verified.
 
+Tested with Obsidian 1.15.1 on macOS.
+
 ## Language conventions
 
 Use English by default for UI labels, user-facing messages, source comments, test descriptions, and documentation. Examples should use English wording. Focused Unicode tests may contain non-English input when it is needed to verify supported text.
