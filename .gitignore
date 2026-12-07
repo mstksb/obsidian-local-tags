@@ -4,3 +4,5 @@ coverage/
 .DS_Store
 *.log
 .serena/
+.skill-state/
+.skill-logs/
