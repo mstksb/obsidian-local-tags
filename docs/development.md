@@ -9,6 +9,9 @@ npm ci --ignore-scripts
 npm run check
 ```
 
+When moving a checkout between operating systems or CPU architectures, run
+`npm ci --ignore-scripts` in the target environment to install its esbuild binary.
+
 `npm run check` checks formatting, validates release metadata, runs the official Obsidian
 ESLint rules and automated tests, then type-checks and builds the distribution. The check
 workflow and release workflow both call this command.
